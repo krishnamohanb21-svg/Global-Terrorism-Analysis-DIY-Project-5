@@ -16,15 +16,15 @@ By systematically analyzing the GTI data, this project aims to provide insights 
 This project will investigate patterns of terrorism-related violence at the global and regional levels: – most and least impacted countries and changes in country ranking over time on terrorism "hotspot" lists; – upward or downward trends; – links between reported incident counts and the human impact (deaths, injuries, hostages); – Country risk profiling; – Visualizing historical trends using dashboard interfaces, choropleth maps or time series charting tools; and – correlations between measured dimensions of violence.
 
 # Dataset Fields
-Iso3c : ISO 3-letter country code
-Country : Country name
-Rank : Annual terrorism rank (1 = most affected)
-Score : Global Terrorism Index score
-Incidents : Number of terrorist incidents
-Fatalities : Number of deaths
-Injuries : Number of injuries
-Hostages :Number of hostages taken
-Year : Year of record (2012–2022)
+1) Iso3c : ISO 3-letter country code
+2) Country : Country name
+3) Rank : Annual terrorism rank (1 = most affected)
+4) Score : Global Terrorism Index score
+5) Incidents : Number of terrorist incidents
+6) Fatalities : Number of deaths
+7) Injuries : Number of injuries
+8) Hostages :Number of hostages taken
+9) Year : Year of record (2012–2022)
 
 
 # Project Objectives 
